@@ -1,0 +1,6 @@
+# Personal details and finished content stay on this machine
+brand/
+output/
+
+__pycache__/
+*.pyc

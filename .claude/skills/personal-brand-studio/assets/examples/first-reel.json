@@ -1,0 +1,7 @@
+{"name": "first-reel", "lang": "en", "handle": "@handle", "tag": {"series": "Build log", "no": "001"}, "week": 1,
+ "scenes": [
+  {"title": "300 books.\n*0 readers.*", "sub": "The honest state of my bookshop.", "seconds": 3.2},
+  {"layout": "list", "title": "What is ready", "items": ["Website", "300 books", "A name"], "seconds": 3.4},
+  {"layout": "list", "title": "What is not", "items": ["Packaging", "First customer", "Good *photos*"], "theme": "ink", "seconds": 3.6},
+  {"layout": "cta", "title": "Stay until the *doors* open.", "text": "What do you sell? Tell me in the comments.", "seconds": 3.4}
+ ]}

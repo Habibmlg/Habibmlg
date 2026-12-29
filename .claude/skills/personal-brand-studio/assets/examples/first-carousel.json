@@ -1,0 +1,9 @@
+{"name": "first-carousel", "format": "ig-portrait", "lang": "en", "handle": "@handle", "tag": {"series": "Build log", "no": "001"}, "week": 1,
+ "slides": [
+  {"layout": "cover", "title": "My bookshop has 300 books and *no readers.*", "sub": "I am building it in public. This is week one."},
+  {"layout": "list", "title": "What is ready", "items": ["A working website", "300 books, listed", "A name"]},
+  {"layout": "list", "title": "What is not", "items": ["Packaging", "My first customer", "A good photo of anything"], "theme": "ink"},
+  {"layout": "point", "title": "My team is me and *AI.*", "text": "It helps with writing, design and video. It made this post too."},
+  {"layout": "list", "title": "What you will see here", "items": ["Real numbers", "Real mistakes", "What AI gets *wrong*"], "theme": "cobalt"},
+  {"layout": "cta", "title": "Follow until the *doors* open.", "text": "Got a shop of your own? Tell me what you sell."}
+ ]}
